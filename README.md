@@ -1,4 +1,14 @@
+<p align="center">
+  <img src="docs/media/banner.webp" width="100%" alt="Colorize AI banner: a black-and-white eagle photo next to its colorized version">
+</p>
+
 # Colorize AI: black-and-white photo colorization
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python 3">
+  <img src="https://img.shields.io/badge/OpenCV-DNN-5c3ee8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV DNN">
+  <img src="https://img.shields.io/badge/License-MIT-3f8f4a?style=flat-square" alt="License MIT">
+</p>
 
 Colorize AI turns a black-and-white photo into a colour one. A short Python script, `b2w.py`, runs the pre-trained Caffe model from *Colorful Image Colorization* (Zhang, Isola and Efros, ECCV 2016) through OpenCV's DNN module. It runs on the CPU and does not train anything: all the learning is in the downloaded weights.
 
